@@ -1,11 +1,14 @@
-<div align="center">
+# Lucas Sarmento | Corretor de Imóveis (@lucassarmento_corretor)
 
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
+Portal imobiliário oficial de **Lucas Sarmento (CRECI-MA 8.354)**, Corretor de Imóveis em **Imperatriz - MA**.
 
-  <h1>Built with AI Studio</h2>
+Atuação completa em **Aluguel • Venda • Compra • Administração**, com foco em casas em condomínio fechado (**EcoPark 3**), apartamentos mobiliados (**Três Poderes**) e oportunidades em **Parque das Mansões** e **Jardim Tropical**.
 
-  <p>The fastest path from prompt to production with Gemini.</p>
+O portal inclui 3 imóveis de demonstração completos que **são ocultados automaticamente assim que o primeiro imóvel real for cadastrado** no painel administrativo.
 
-  <a href="https://aistudio.google.com/apps">Start building</a>
+## Canais Oficiais
 
-</div>
+- **WhatsApp / Telefone:** (99) 98200-0708
+- **Link direto WhatsApp:** [bit.ly/Lucassarmentocorretor](https://bit.ly/Lucassarmentocorretor)
+- **Instagram:** [@lucassarmento_corretor](https://www.instagram.com/lucassarmento_corretor?knvt=MWZ6bTFjdW55Y24xeA==)
+- **Cidade:** Imperatriz - MA
